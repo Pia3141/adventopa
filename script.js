@@ -93,10 +93,16 @@ let show = (e) =>{
             field.innerHTML= `<audio controls src="${list[id-1]['sound']}"></audio>`
 
             let imageBtn = document.getElementById('image-btn');
+            let revealBtn = document.getElementById('reveal-btn')
 
             imageBtn.addEventListener('click', ()=>{
-                image.innerHTML=`<img src="${list[id-1]['image']}" width="50%">`
+                image.innerHTML=`<img src="${list[id-1]['image']}">`
+                imageBtn.style.display = 'none';
+                })
 
+            revealBtn.addEventListener('click',()=>{
+                document.getElementById('lösung').innerText=list[id-1]['bird'];
+                revealBtn.style.display='none'
             })
 
         }

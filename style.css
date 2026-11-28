@@ -77,6 +77,19 @@ body{
     padding:10px;
 }
 
+#bird-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+#bird-image img {
+    max-width: 50%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
 
 #modal-body {
     display: flex;
@@ -84,6 +97,12 @@ body{
     align-items: center;
     justify-content: center;
 } 
+
+.modal-footer{
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+}
 
 @media only screen and (max-width: 400px) {
 
@@ -110,4 +129,6 @@ body{
 
         font-size: 2.5em;
     }
+
+    
 }
