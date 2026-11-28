@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+h1{
+    margin: 20px 0px 100px 0px !important; 
+    font-family: "Mountains of Christmas", serif;
+}
+
+.container{
+    display:flex;
+    flex-direction: row;
+    justify-content:center;
+}
+
+img{
+    max-width: 30vw;
+}

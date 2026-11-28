@@ -19,9 +19,20 @@ body{
     background-repeat: no-repeat;
     background-size:cover;
     height: 100%;
-    background: url('https://cdn.pixabay.com/photo/2020/11/17/21/12/christmas-trees-5753689_1280.jpg');
+
 
     overflow:hidden;
+
+}
+
+.music-body{
+    background: url('https://cdn.pixabay.com/photo/2015/12/06/20/10/christmas-bauble-1079926_1280.jpg');
+    color:#765344;
+}
+
+.bird-body{
+    background: url('https://cdn.pixabay.com/photo/2018/03/31/18/10/watercolour-3278811_1280.jpg');
+    color:#263B43 ;
 
 }
 
@@ -42,7 +53,7 @@ body{
 .door {
     min-height:0;
 
-    border: 2.5px solid #8f220c;
+    border: 2.5px solid;
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -51,8 +62,7 @@ body{
     font-family: "Mountains of Christmas", serif;
     font-weight: 900;
     font-style:normal;
-    color: #f43131;
-    text-shadow: 3px 3px #931900c2;
+    text-shadow: 3px 3px;
 
 }
 
@@ -67,9 +77,6 @@ body{
     padding:10px;
 }
 
-#link-btn {
-    background-color: rgb(112, 0, 19) !important;
-}
 
 #modal-body {
     display: flex;
