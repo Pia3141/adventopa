@@ -71,10 +71,10 @@ let doors = Array.from(document.getElementsByClassName('door'));
 
 let show = (e) =>{
     let id = Number(e.target.id);
-    let today = new Date("2026-12-16");
+    let today = new Date();
     //let open = new Date(2026, 11, id); // !!!ÄNDERN
 
-    if (id == today.getDate()){
+    if (id <= today.getDate()){
         let list;
         if (theme=='music'){
             field = document.getElementById('modal-body')
