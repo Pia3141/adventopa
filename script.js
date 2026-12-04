@@ -74,7 +74,7 @@ let show = (e) =>{
     let today = new Date();
     //let open = new Date(2026, 11, id); // !!!ÄNDERN
 
-    if (id <= today.getDate()){
+    if (id >= today.getDate()){
         let list;
         if (theme=='music'){
             field = document.getElementById('modal-body')
